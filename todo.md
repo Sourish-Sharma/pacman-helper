@@ -1,0 +1,1 @@
+- make the print_usage handle a filestream so it can decide between stdout and stderr
